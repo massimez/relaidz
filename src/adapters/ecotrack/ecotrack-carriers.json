@@ -1,0 +1,38 @@
+{
+  "dhd": {
+    "name": "DHD Livraison",
+    "baseUrl": "https://platform.dhd-dz.com"
+  },
+  "anderson": {
+    "name": "Anderson Logistique",
+    "baseUrl": "https://anderson-ecommerce.ecotrack.dz"
+  },
+  "rb-livraison": {
+    "name": "RB Livraison",
+    "baseUrl": "https://rblivraison.ecotrack.dz"
+  },
+  "conexlog": {
+    "name": "Conexlog",
+    "baseUrl": "https://app.conexlog-dz.com"
+  },
+  "rocket": {
+    "name": "Rocket Delivery",
+    "baseUrl": "https://rocket.ecotrack.dz"
+  },
+  "golivri": {
+    "name": "GoLivri",
+    "baseUrl": "https://golivri.ecotrack.dz"
+  },
+  "msm-go": {
+    "name": "MSM Go",
+    "baseUrl": "https://msmgo.ecotrack.dz"
+  },
+  "world-express": {
+    "name": "World Express",
+    "baseUrl": "https://worldexpress.ecotrack.dz"
+  },
+  "48hr-livraison": {
+    "name": "48H Livraison",
+    "baseUrl": "https://48hr.ecotrack.dz"
+  }
+}
