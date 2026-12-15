@@ -1,0 +1,86 @@
+{
+  "name": "relaidz",
+  "version": "0.1.0",
+  "description": "Zero-dependency, 100% local TypeScript shipping SDK for Algerian parcel carriers (Yalidine, GuepEx, ZRExpress, Maystro, Ecotrack/DHD, NoEST, E-com, MDM, Elogistia)",
+  "keywords": [
+    "algeria",
+    "algerie",
+    "dz",
+    "shipping",
+    "delivery",
+    "livraison",
+    "colis",
+    "parcel",
+    "ecommerce",
+    "cod",
+    "sdk",
+    "typescript",
+    "zero-dependencies",
+    "yalidine",
+    "guepex",
+    "zrexpress",
+    "maystro",
+    "ecotrack",
+    "dhd",
+    "noest",
+    "ecom-delivery",
+    "mdm-express",
+    "elogistia",
+    "wilaya",
+    "commune"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./geo": {
+      "types": "./dist/geo/index.d.ts",
+      "default": "./dist/geo/index.js"
+    },
+    "./geo/dairas": {
+      "types": "./dist/geo/dairas.d.ts",
+      "default": "./dist/geo/dairas.js"
+    },
+    "./geo/lazy": {
+      "types": "./dist/geo/lazy.d.ts",
+      "default": "./dist/geo/lazy.js"
+    },
+    "./geo/maps": {
+      "types": "./dist/geo/maps.d.ts",
+      "default": "./dist/geo/maps.js"
+    },
+    "./phone": {
+      "types": "./dist/core/validation/phone.d.ts",
+      "default": "./dist/core/validation/phone.js"
+    }
+  },
+  "files": [
+    "dist",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && node scripts/copy-data.mjs",
+    "check": "ultracite check",
+    "fix": "ultracite fix",
+    "prepublishOnly": "npm run check && npm run typecheck && npm test && npm run build",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.12",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0",
+    "ultracite": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
