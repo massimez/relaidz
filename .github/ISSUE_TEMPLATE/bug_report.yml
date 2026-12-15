@@ -1,0 +1,40 @@
+name: Bug Report
+description: Report a bug or carrier API mismatch in RelaiDz
+labels: [ "bug" ]
+body:
+  - type: dropdown
+    id: carrier
+    attributes:
+      label: Carrier / Module
+      options:
+        - Core / RelaiDz Client
+        - Yalidine / GuepEx
+        - ZRExpress (v1 / v2)
+        - Ecotrack (DHD, Anderson, etc.)
+        - Maystro Delivery
+        - NoEST Express
+        - E-com Delivery
+        - MDM Express
+        - Elogistia
+        - Sandbox
+        - Geo / Phone / Status
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: payload
+    attributes:
+      label: Anonymized request / response (NO real API keys or customer phones)
+      description: Paste any relevant error message or anonymized JSON payload.
+      render: json
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version
+      placeholder: "v24.x"

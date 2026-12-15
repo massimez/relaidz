@@ -1,0 +1,31 @@
+name: Request a New Carrier / Ecotrack Preset
+description: Suggest a new Algerian parcel carrier or Ecotrack white-label courier
+labels: [ "enhancement", "carrier" ]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Carrier Name
+      placeholder: "e.g. Z Express"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Does this carrier run on Ecotrack?
+      options:
+        - Yes (Ecotrack white-label — just needs baseUrl)
+        - No (separate REST API)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: API Base URL or Documentation Link
+      placeholder: "https://..."
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (auth headers, endpoints, quirks)
+      description: Share any public docs or anonymized sample payloads (never paste real tokens).
