@@ -8,6 +8,7 @@ import type {
   Commune,
   CreateParcelInput,
   HealthCheckResult,
+  LabelResult,
   Parcel,
   ParcelStatus,
   RateQuery,
@@ -252,6 +253,32 @@ export class MaystroAdapter implements CarrierAdapter {
       body: { status: 50, abort_reason: 21 },
     });
     return true;
+  }
+
+  async getLabel(tracking: string): Promise<LabelResult> {
+    const cleanTracking = assertTracking(tracking, this.id);
+    const pdf = await this.backendHttp.requestBytes({
+      method: "POST",
+      path: "/delivery/starter/starter_bordureau/",
+      body: {
+        all_created: true,
+        orders_ids: [cleanTracking],
+      },
+    });
+
+    if (pdf.byteLength === 0) {
+      throw new CarrierError(
+        `Maystro returned an empty label for "${cleanTracking}"`,
+        { carrier: this.id }
+      );
+    }
+
+    return {
+      carrier: this.id,
+      tracking: cleanTracking,
+      pdf,
+      format: "pdf",
+    };
   }
 
   async getCommunes(wilayaCode: number): Promise<Commune[]> {

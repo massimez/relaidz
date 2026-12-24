@@ -65,3 +65,25 @@ export function getStatusLabel(
 ): string {
   return STATUS_LABELS[status][locale];
 }
+
+/**
+ * Returns true if the parcel has reached a final state (stop polling).
+ */
+export function isTerminalStatus(status: ParcelStatus): boolean {
+  return (
+    status === "DELIVERED" || status === "RETURNED" || status === "CANCELLED"
+  );
+}
+
+/**
+ * Returns true if the parcel is currently moving through the carrier network.
+ */
+export function isActiveStatus(status: ParcelStatus): boolean {
+  return (
+    status === "PICKED_UP" ||
+    status === "IN_TRANSIT" ||
+    status === "AT_HUB" ||
+    status === "OUT_FOR_DELIVERY" ||
+    status === "RETURN_REQUESTED"
+  );
+}

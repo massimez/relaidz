@@ -22,7 +22,7 @@ export function createMockFetch(
   handler: (
     url: string,
     init?: RequestInit
-  ) => { status?: number; body: unknown }
+  ) => { status?: number; body: unknown; contentType?: string }
 ): FetchLike {
   return ((input: string | URL | Request, init?: RequestInit) => {
     let url: string;
@@ -34,11 +34,19 @@ export function createMockFetch(
       ({ url } = input);
     }
 
-    const { status = 200, body } = handler(url, init);
+    const { status = 200, body, contentType } = handler(url, init);
+    if (body instanceof Uint8Array) {
+      return Promise.resolve(
+        new Response(new Uint8Array(body), {
+          status,
+          headers: { "Content-Type": contentType ?? "application/pdf" },
+        })
+      );
+    }
     return Promise.resolve(
       new Response(JSON.stringify(body), {
         status,
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": contentType ?? "application/json" },
       })
     );
   }) as FetchLike;

@@ -35,6 +35,15 @@ describe("MaystroAdapter", () => {
           const isDesk = url.includes("delivery_type=2");
           return { body: { delivery_price: isDesk ? 250 : 450 } };
         }
+        if (url.includes("/delivery/starter/starter_bordureau/")) {
+          const payload = JSON.parse(String(init?.body)) as {
+            all_created: boolean;
+            orders_ids: string[];
+          };
+          assert.equal(payload.all_created, true);
+          assert.deepEqual(payload.orders_ids, ["MAY-001"]);
+          return { body: new Uint8Array([0x25, 0x50, 0x44, 0x46]) };
+        }
         return { status: 404, body: {} };
       }),
     });
@@ -50,5 +59,9 @@ describe("MaystroAdapter", () => {
     const rates = await maystro.getRates({ fromWilaya: 16, toWilaya: 16 });
     assert.equal(rates[0]?.homePrice, 450);
     assert.equal(rates[0]?.stopdeskPrice, 250);
+
+    const label = await maystro.getLabel("MAY-001");
+    assert.equal(label.format, "pdf");
+    assert.deepEqual(label.pdf, new Uint8Array([0x25, 0x50, 0x44, 0x46]));
   });
 });

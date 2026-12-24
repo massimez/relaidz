@@ -25,11 +25,21 @@ import {
 } from "../../core/validation/validation.ts";
 import { assertWilayaCode } from "../../geo/wilayas.ts";
 
-export type YalidinePresetId = "yalidine" | "guepex";
+export type YalidinePresetId =
+  | "yalidine"
+  | "guepex"
+  | "yalitec"
+  | "easy-and-speed"
+  | "economiqua"
+  | "we-can";
 
 export const YALIDINE_PRESETS: Record<YalidinePresetId, string> = {
   yalidine: "https://api.yalidine.app/v1",
   guepex: "https://api.guepex.app/v1",
+  yalitec: "https://api.yalitec.me/v1",
+  "easy-and-speed": "https://api.easyandspeed.app/v1",
+  economiqua: "https://api.economiqua.app/v1",
+  "we-can": "https://api.wecanservices.me/v1",
 };
 
 export interface YalidineConfig extends AdapterRuntimeOptions {

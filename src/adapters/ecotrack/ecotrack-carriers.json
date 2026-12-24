@@ -34,5 +34,269 @@
   "48hr-livraison": {
     "name": "48H Livraison",
     "baseUrl": "https://48hr.ecotrack.dz"
+  },
+  "alania-express": {
+    "name": "Alania Express",
+    "baseUrl": "https://alania.ecotrack.dz"
+  },
+  "allo-livraison": {
+    "name": "Allo Livraison",
+    "baseUrl": "https://allolivraison.ecotrack.dz"
+  },
+  "amana-speed": {
+    "name": "Amana Speed",
+    "baseUrl": "https://amana.ecotrack.dz"
+  },
+  "aranex": {
+    "name": "Aranex",
+    "baseUrl": "https://aranex.ecotrack.dz"
+  },
+  "areex": {
+    "name": "Areex Delivery",
+    "baseUrl": "https://areex.ecotrack.dz"
+  },
+  "atlas-express": {
+    "name": "Atlas Express",
+    "baseUrl": "https://atlaexpress.ecotrack.dz"
+  },
+  "ba-consult": {
+    "name": "BA Consult Express",
+    "baseUrl": "https://bacexpress.ecotrack.dz"
+  },
+  "bfk-express": {
+    "name": "BFK Express",
+    "baseUrl": "https://bfkexpress.ecotrack.dz"
+  },
+  "boogi": {
+    "name": "Boogi",
+    "baseUrl": "https://boogi.ecotrack.dz"
+  },
+  "champion-logistics": {
+    "name": "Champion Logistics",
+    "baseUrl": "https://champion.ecotrack.dz"
+  },
+  "chronorex": {
+    "name": "Chronorex",
+    "baseUrl": "https://chronorex.ecotrack.dz"
+  },
+  "cirta-express": {
+    "name": "Cirta Express",
+    "baseUrl": "https://cirtaexpress.ecotrack.dz"
+  },
+  "colex": {
+    "name": "Colex",
+    "baseUrl": "https://colex.ecotrack.dz"
+  },
+  "colireli": {
+    "name": "Colireli",
+    "baseUrl": "https://colireli.ecotrack.dz"
+  },
+  "colizone": {
+    "name": "Colizone",
+    "baseUrl": "https://colizone.ecotrack.dz"
+  },
+  "coyote-express": {
+    "name": "Coyote Express",
+    "baseUrl": "https://coyoteexpressdz.ecotrack.dz"
+  },
+  "delivro-mail": {
+    "name": "Delivro Mail",
+    "baseUrl": "https://delivromail.ecotrack.dz"
+  },
+  "distazero": {
+    "name": "Distazero",
+    "baseUrl": "https://distazero.ecotrack.dz"
+  },
+  "eco-rapide": {
+    "name": "Eco Rapide Express",
+    "baseUrl": "https://ecorapide-express.ecotrack.dz"
+  },
+  "el-guide": {
+    "name": "El Guide Delivery",
+    "baseUrl": "https://elguidedelivery.ecotrack.dz"
+  },
+  "expedia-chrono": {
+    "name": "Expedia Chrono",
+    "baseUrl": "https://expediachrono.ecotrack.dz"
+  },
+  "fast-horse": {
+    "name": "Fast Horse Express",
+    "baseUrl": "https://fasthorse.ecotrack.dz"
+  },
+  "fretdirect": {
+    "name": "FRET.Direct",
+    "baseUrl": "https://fret.ecotrack.dz"
+  },
+  "fz-delivery": {
+    "name": "FZ Delivery",
+    "baseUrl": "https://fzdelivery.ecotrack.dz"
+  },
+  "gs-ecommerce": {
+    "name": "GS Ecommerce",
+    "baseUrl": "https://gsecommerce.ecotrack.dz"
+  },
+  "hdd-express": {
+    "name": "HDD Express",
+    "baseUrl": "https://hhdexpress.ecotrack.dz"
+  },
+  "imir-logistics": {
+    "name": "Imir Logistics",
+    "baseUrl": "https://imir.ecotrack.dz"
+  },
+  "jaguar-livraison": {
+    "name": "Jaguar Livraison",
+    "baseUrl": "https://jaguar.ecotrack.dz"
+  },
+  "jo-express": {
+    "name": "JO Express",
+    "baseUrl": "https://joexpress.ecotrack.dz"
+  },
+  "lihlih-express": {
+    "name": "LihLih Express",
+    "baseUrl": "https://lihlihexpress.ecotrack.dz"
+  },
+  "lynx": {
+    "name": "Lynx Express",
+    "baseUrl": "https://lynx.ecotrack.dz"
+  },
+  "major-express": {
+    "name": "Major Express",
+    "baseUrl": "https://majorex.ecotrack.dz"
+  },
+  "mars-express": {
+    "name": "Mars Express",
+    "baseUrl": "https://marsexpress.ecotrack.dz"
+  },
+  "mazaya-logistics": {
+    "name": "Mazaya Logistics",
+    "baseUrl": "https://mazaya.ecotrack.dz"
+  },
+  "med-express": {
+    "name": "Med Express",
+    "baseUrl": "https://medexpress.ecotrack.dz"
+  },
+  "mono-hub": {
+    "name": "Mono Hub",
+    "baseUrl": "https://mono.ecotrack.dz"
+  },
+  "navex-delivery": {
+    "name": "Navex Delivery",
+    "baseUrl": "https://navexdelivery.ecotrack.dz"
+  },
+  "negmar-express": {
+    "name": "Negmar Express",
+    "baseUrl": "https://negmar.ecotrack.dz"
+  },
+  "om-courrier": {
+    "name": "OM Courrier",
+    "baseUrl": "https://omexpress.ecotrack.dz"
+  },
+  "on-time-express": {
+    "name": "On Time Express",
+    "baseUrl": "https://ontime.ecotrack.dz"
+  },
+  "ovred": {
+    "name": "Ovred",
+    "baseUrl": "https://ovred.ecotrack.dz"
+  },
+  "packers": {
+    "name": "Packers",
+    "baseUrl": "https://packers.ecotrack.dz"
+  },
+  "pdex": {
+    "name": "PDEX",
+    "baseUrl": "https://pdex.ecotrack.dz"
+  },
+  "prest": {
+    "name": "Prest",
+    "baseUrl": "https://prest.ecotrack.dz"
+  },
+  "quick-delivery": {
+    "name": "Quick Delivery",
+    "baseUrl": "https://quickdelivery.ecotrack.dz"
+  },
+  "red-ex": {
+    "name": "Red Ex",
+    "baseUrl": "https://redex.ecotrack.dz"
+  },
+  "rex-livraison": {
+    "name": "Rex Livraison",
+    "baseUrl": "https://rex.ecotrack.dz"
+  },
+  "rihal-express": {
+    "name": "Rihal Express",
+    "baseUrl": "https://rihalexpress.ecotrack.dz"
+  },
+  "rj-360": {
+    "name": "RJ 360 Express",
+    "baseUrl": "https://rj360express.ecotrack.dz"
+  },
+  "rm-express": {
+    "name": "RM Express",
+    "baseUrl": "https://rmexpress.ecotrack.dz"
+  },
+  "rs-express": {
+    "name": "RS Express",
+    "baseUrl": "https://rsexpress.ecotrack.dz"
+  },
+  "ruta-express": {
+    "name": "Ruta Express",
+    "baseUrl": "https://rutaexpress.ecotrack.dz"
+  },
+  "salva-delivery": {
+    "name": "Salva Delivery",
+    "baseUrl": "https://salvadelivery.ecotrack.dz"
+  },
+  "samex": {
+    "name": "Samex",
+    "baseUrl": "https://samex.ecotrack.dz"
+  },
+  "sbl-express": {
+    "name": "SBL Express",
+    "baseUrl": "https://sbl.ecotrack.dz"
+  },
+  "speed-delivery": {
+    "name": "Speed Delivery",
+    "baseUrl": "https://speeddelivery.ecotrack.dz"
+  },
+  "speed-mail": {
+    "name": "Speed Mail",
+    "baseUrl": "https://speedmail.ecotrack.dz"
+  },
+  "sultan-colis": {
+    "name": "Sultan Colis Express",
+    "baseUrl": "https://sultancolisexpress.ecotrack.dz"
+  },
+  "swift-express": {
+    "name": "Swift Express",
+    "baseUrl": "https://swift.ecotrack.dz"
+  },
+  "tawsil-star": {
+    "name": "Tawsil Star",
+    "baseUrl": "https://tawsil.ecotrack.dz"
+  },
+  "tsl-express": {
+    "name": "TSL Express",
+    "baseUrl": "https://tsl.ecotrack.dz"
+  },
+  "univer-delivery": {
+    "name": "Univer Delivery",
+    "baseUrl": "https://univerdelivery.ecotrack.dz"
+  },
+  "vitrans": {
+    "name": "Vitrans",
+    "baseUrl": "https://vitrans.ecotrack.dz"
+  },
+  "weewee-delivery": {
+    "name": "WeeWee Delivery",
+    "baseUrl": "https://weeweedelivery.ecotrack.dz"
+  },
+  "win-delivery": {
+    "name": "Win Delivery",
+    "baseUrl": "https://windelivery.ecotrack.dz"
+  },
+  "zinya-tec": {
+    "name": "Zinya Tec",
+    "baseUrl": "https://zinyatec.ecotrack.dz"
   }
 }

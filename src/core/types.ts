@@ -8,7 +8,8 @@ export type BuiltinCarrierId =
   | "noest"
   | "ecom"
   | "mdm"
-  | "elogistia";
+  | "elogistia"
+  | "zimou";
 
 export type CarrierId = BuiltinCarrierId | (string & {});
 
@@ -134,11 +135,22 @@ export interface RateQuote {
   toWilaya: number;
 }
 
+export type LabelFormat = "pdf" | "pdf_url" | "html_url" | "image_url";
+
 export interface LabelResult {
   carrier: CarrierId;
+  format?: LabelFormat;
   pdf?: Uint8Array;
   tracking: string;
   url?: string;
+}
+
+export interface CarrierMetadata {
+  apiDocs?: string;
+  id: CarrierId;
+  name: string;
+  trackingUrl?: string;
+  website?: string;
 }
 
 export type FetchLike = typeof fetch;

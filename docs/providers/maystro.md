@@ -33,6 +33,7 @@ const relai = new RelaiDz({
 | `getRates`     | `GET {backend}/stores/delivery_price/?commune=&delivery_type=&express=false` | Queries `delivery_type=1` (home) and `delivery_type=2` (stopdesk).                  |
 | `getCommunes`  | `GET {orders}/base/communes/?wilaya={code}`                                  | Returns Maystro's internal numeric commune IDs.                                     |
 | `cancelParcel` | `PATCH {backend}/shared/status/{id}/`                                        | Sends `{ status: 50, abort_reason: 21 }` (`ABORTED`).                               |
+| `getLabel`     | `POST {backend}/delivery/starter/starter_bordureau/`                         | Returns raw PDF bytes (`Uint8Array`, `format: "pdf"`).                              |
 | `healthCheck`  | `GET {orders}/base/wilayas/`                                                 | Verifies token against the orders host.                                             |
 
 ---

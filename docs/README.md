@@ -19,3 +19,4 @@ Welcome to the **RelaiDz** documentation — a zero-dependency, 100% local TypeS
 - [**E-com Delivery (API v2)**](./providers/ecom.md) — Dual headers (`X-API-Key` + `X-API-Token`), field length caps, HTTP 201 partial failures.
 - [**MDM Express**](./providers/mdm.md) — Fulfillment/catalog product model, `storeId`, `DZA` geo codes, Swagger docs.
 - [**Elogistia**](./providers/elogistia.md) — Query-string API key security note, required `email` field, `stop_desk` values (`1` vs `2`).
+- [**Zimou Express**](./providers/zimou.md) — Delivery router (v3 API), `Express`/`Flexible` home tiers, numeric `status_id` mapping, partner tracking.

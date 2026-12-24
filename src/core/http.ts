@@ -78,13 +78,41 @@ export class HttpClient {
   }
 
   async request<T = unknown>(opts: RequestOptions): Promise<T> {
+    const res = await this.execute(opts, "application/json");
+    const payload = await parsePayload(res);
+
+    if (!res.ok) {
+      this.throwForStatus(res, payload);
+    }
+
+    return payload as T;
+  }
+
+  /**
+   * Fetch raw binary bytes (e.g. PDF shipping labels) with the same timeout & error handling.
+   */
+  async requestBytes(opts: RequestOptions): Promise<Uint8Array> {
+    const res = await this.execute(opts, "application/pdf, */*");
+
+    if (!res.ok) {
+      const payload = await parsePayload(res);
+      this.throwForStatus(res, payload);
+    }
+
+    return new Uint8Array(await res.arrayBuffer());
+  }
+
+  private async execute(
+    opts: RequestOptions,
+    defaultAccept: string
+  ): Promise<Response> {
     const url = this.buildUrl(opts.path, opts.query);
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), this.timeoutMs);
 
     try {
       const headers: Record<string, string> = {
-        Accept: "application/json",
+        Accept: defaultAccept,
         ...this.defaultHeaders,
         ...opts.headers,
       };
@@ -97,20 +125,12 @@ export class HttpClient {
         body = JSON.stringify(opts.body);
       }
 
-      const res = await this.fetchFn(url, {
+      return await this.fetchFn(url, {
         method: opts.method ?? "GET",
         headers,
         body,
         signal: controller.signal,
       });
-
-      const payload = await parsePayload(res);
-
-      if (!res.ok) {
-        this.throwForStatus(res, payload);
-      }
-
-      return payload as T;
     } catch (err) {
       if (
         controller.signal.aborted ||
